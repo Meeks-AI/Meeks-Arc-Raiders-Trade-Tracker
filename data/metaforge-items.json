@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:24:57.691Z",
+  "updatedAt": "2026-12-02T05:46:17.046Z",
   "count": 1519,
   "data": [
     {
@@ -51515,7 +51515,7 @@
       "description": "Reduces fall speed when used in the air, but has a wind-up time before reaching full force. Shuts down once out of power.",
       "item_type": "Quick Use",
       "loadout_slots": [],
-      "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/9af66ed2b5b80b2445a3a8d8cad66676f055f3955c8ee90d5c05cac6f9dfd1d2.png",
+      "icon": "https://static.metaforge.app/arc-raiders/icons/powered-descender.webp",
       "rarity": "Epic",
       "value": 10000,
       "workbench": null,
@@ -51574,7 +51574,7 @@
       "flavor_text": "",
       "subcategory": "",
       "created_at": "2026-04-28T09:10:22.651155+00:00",
-      "updated_at": "2026-10-09T09:06:05.083+00:00",
+      "updated_at": "2026-12-01T13:40:34.835448+00:00",
       "shield_type": "",
       "loot_area": "",
       "sources": null,
@@ -51596,7 +51596,7 @@
       "description": "Lets you craft a Powered Descender",
       "item_type": "Blueprint",
       "loadout_slots": [],
-      "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/9af66ed2b5b80b2445a3a8d8cad66676f055f3955c8ee90d5c05cac6f9dfd1d2.png",
+      "icon": "https://static.metaforge.app/arc-raiders/icons/powered-descender.webp",
       "rarity": "Legendary",
       "value": 5000,
       "workbench": null,
@@ -67620,13 +67620,13 @@
       "cosmetic": null
     },
     {
-      "id": "study-armchair-design-res-armchair-01-a",
+      "id": "study-armchair-design-res-sofa-01-y150-a",
       "name": "Study Armchair Design",
       "description": null,
       "item_type": "Design",
       "loadout_slots": [],
-      "icon": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
-      "rarity": "Legendary",
+      "icon": "https://static.metaforge.app/arc-raiders/preview/20261007/04b92633a931d131142ac0b436d6dbdceb8e8ab1b57e42b6bfd2b668681c9d6d.png",
+      "rarity": "Uncommon",
       "value": 5000,
       "workbench": null,
       "stat_block": {
@@ -67648,13 +67648,13 @@
       "cosmetic": null
     },
     {
-      "id": "study-armchair-design-res-sofa-01-y150-a",
+      "id": "study-armchair-design-res-armchair-01-a",
       "name": "Study Armchair Design",
       "description": null,
       "item_type": "Design",
       "loadout_slots": [],
-      "icon": "https://static.metaforge.app/arc-raiders/preview/20261007/04b92633a931d131142ac0b436d6dbdceb8e8ab1b57e42b6bfd2b668681c9d6d.png",
-      "rarity": "Uncommon",
+      "icon": "https://static.metaforge.app/arc-raiders/preview/20261030/eab3e05466f62a712a19814d463f2dd5b11c637eecd5f98ddc64cb39b0421426.png",
+      "rarity": "Legendary",
       "value": 5000,
       "workbench": null,
       "stat_block": {
